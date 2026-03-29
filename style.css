@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+
+:root {
+    --rouge-premium: #e11d48;
+    --bleu-profond: #0f172a;
+    --fond-sombre: #020617;
+}
+
+body { font-family: 'Plus Jakarta Sans', sans-serif; -webkit-tap-highlight-color: transparent; }
+
+/* HERO — pas de fixed sur iOS, ça bug */
+.bg-hero {
+    background: linear-gradient(rgba(2, 6, 23, 0.88), rgba(15, 23, 42, 0.80)),
+                url('https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200&auto=format&fit=crop');
+    background-size: cover;
+    background-position: center;
+}
+
+.glass-effect {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.btn-modern { transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.btn-modern:active { transform: scale(0.97); }
+@media (min-width: 1024px) {
+    .btn-modern:hover {
+        transform: translateY(-4px) scale(1.02);
+        box-shadow: 0 20px 30px -10px rgba(225, 29, 72, 0.4);
+    }
+}
+
+.brand-logo { background: linear-gradient(135deg, #e11d48 0%, #be123c 100%); }
+
+@keyframes shadow-pulse {
+    0%   { box-shadow: 0 0 0 0px rgba(225, 29, 72, 0.4); }
+    100% { box-shadow: 0 0 0 18px rgba(225, 29, 72, 0); }
+}
+.pulse-red { animation: shadow-pulse 2s infinite; }
+
+/* ── CARTE SERVICE mobile : image réduite ── */
+.service-img { height: 180px; }
+@media (min-width: 1024px) { .service-img { height: auto; aspect-ratio: 4/5; } }
+
+/* ── FAQ accordion ── */
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+}
+.faq-answer.open { max-height: 200px; }
+.faq-icon { transition: transform 0.3s ease; display: inline-block; }
+.faq-item.open .faq-icon { transform: rotate(45deg); }
+.faq-item.open { border-color: #e11d48 !important; }
+
+/* ── Bouton flottant mobile ── */
+.floating-cta {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+    display: none;
+}
+@media (max-width: 768px) { .floating-cta { display: flex; } }
+
+/* ── Bannière démo ── */
+.demo-banner {
+    background: linear-gradient(90deg, #0f172a, #1e293b);
+    border-bottom: 2px solid #e11d48;
+}
+
+/* ── Avatar avis ── */
+.avatar-circle {
+    width: 44px; height: 44px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 800; font-size: 1rem; color: white; flex-shrink: 0;
+}
+
+/* ── Compteurs ── */
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+.counter-wrap { animation: fadeUp 0.7s ease both; }

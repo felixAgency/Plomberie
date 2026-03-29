@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <link rel="icon" type="image/png" href="https://cdn-icons-png.flaticon.com/512/3125/3125713.png">
+    <title>Plombier Angers - Dépannage, Chauffage & Recherche de Fuite 49</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-white text-slate-800 antialiased">
+
+<!-- ═══════════════════════════════════════════
+     HEADER — épuré, rien de redondant
+════════════════════════════════════════════ -->
+<header class="sticky top-0 bg-white/95 backdrop-blur-xl z-[100] border-b border-slate-100 shadow-sm">
+    <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+            <div class="w-9 h-9 brand-logo rounded-xl flex items-center justify-center text-white font-bold shadow-md shadow-rose-200">P</div>
+            <div>
+                <span class="block font-extrabold text-base text-slate-900 leading-none">Plombier Angers</span>
+                <span class="text-[9px] uppercase tracking-[0.18em] text-rose-600 font-semibold">Service Premium</span>
+            </div>
+        </div>
+
+        <!-- Nav desktop uniquement -->
+        <nav class="hidden lg:flex items-center gap-8 font-medium text-slate-600 text-sm">
+            <a href="#histoire" class="hover:text-rose-600 transition-colors">L'entreprise</a>
+            <a href="#services" class="hover:text-rose-600 transition-colors">Services</a>
+            <a href="#fuite" class="hover:text-rose-600 transition-colors">Fuites</a>
+            <a href="#tarifs" class="hover:text-rose-600 transition-colors">Tarifs</a>
+            <a href="#contact" class="hover:text-rose-600 transition-colors">Contact</a>
+        </nav>
+
+        <!-- Droite : numéro sur desktop, rien sur mobile (le hero s'en charge) -->
+        <div class="flex items-center gap-3">
+            <a href="tel:0743677303" class="hidden sm:flex items-center gap-2 text-slate-900 font-bold text-sm hover:text-rose-600 transition">
+                <i class="fa-solid fa-phone text-rose-600 text-xs"></i> 07 43 67 73 03
+            </a>
+            <!-- Menu burger mobile — simple et propre -->
+            <button onclick="toggleMenu()" class="lg:hidden w-9 h-9 flex flex-col items-center justify-center gap-1.5" aria-label="Menu">
+                <span class="w-5 h-0.5 bg-slate-700 rounded transition-all" id="bar1"></span>
+                <span class="w-5 h-0.5 bg-slate-700 rounded transition-all" id="bar2"></span>
+                <span class="w-4 h-0.5 bg-slate-700 rounded transition-all" id="bar3"></span>
+            </button>
+        </div>
+    </div>
+
+
+</header>
+
+<!-- ═══════════════════════════════════════════
+     HERO — 1 seul CTA principal
+════════════════════════════════════════════ -->
+<section class="bg-hero text-white px-4 py-14 md:py-40 relative text-center overflow-hidden">
+    <div class="container mx-auto relative z-10 max-w-3xl">
+
+        <!-- Badge discret -->
+        <div class="inline-flex items-center glass-effect px-3 py-1.5 rounded-full mb-6">
+            <span class="flex h-2 w-2 rounded-full bg-emerald-400 mr-2.5 animate-pulse"></span>
+            <span class="text-[10px] font-semibold uppercase tracking-widest text-slate-200">Disponible · RGE · Décennale</span>
+            <span class="ml-2.5 text-yellow-400 text-xs">★★★★★</span>
+        </div>
+
+        <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold mb-4 leading-[1.1] tracking-tight">
+            Plombier à <span class="text-rose-500">Angers</span><br>
+            <span class="text-3xl sm:text-4xl md:text-6xl font-bold opacity-90">Dépannage 24h/24</span>
+        </h1>
+
+        <p class="text-sm md:text-base leading-relaxed mb-8 opacity-75 max-w-xl mx-auto font-light">
+            Intervention en <strong class="opacity-100">30 min</strong> · La Doutre, Belle-Beille, Saint-Serge<br>
+            Devis gratuit · Prix fixé avant intervention
+        </p>
+
+        <!-- UN seul bouton principal, bien visible -->
+        <a href="tel:0743677303"
+           class="inline-flex items-center justify-center gap-3 bg-rose-600 text-white px-10 py-5 rounded-2xl text-xl font-black shadow-2xl btn-modern pulse-red w-full sm:w-auto">
+            <i class="fa-solid fa-phone-flip"></i> 07 43 67 73 03
+        </a>
+
+        <!-- Lien secondaire très discret -->
+        <p class="mt-5 text-xs text-white/40">
+            ou <a href="#contact" class="underline underline-offset-2 hover:text-white/70 transition">demander un devis par écrit</a>
+        </p>
+
+    </div>
+</section>
+
+
+
+
+<!-- ═══════════════════════════════════════════
+     HISTOIRE
+════════════════════════════════════════════ -->
+<section id="histoire" class="py-14 md:py-24 bg-white overflow-hidden">
+    <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+            <div class="relative">
+                <div class="flex items-center gap-3 text-rose-600 font-bold mb-4 text-xs tracking-widest uppercase">
+                    <span class="w-6 h-[2px] bg-rose-600"></span> Expertise Locale
+                </div>
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold text-slate-900 mb-5 leading-tight">
+                    Votre Plombier Angevin<br>depuis 2004
+                </h2>
+                <p class="text-slate-600 text-base mb-4 leading-relaxed">
+                    Avec plus de <strong>20 ans d'expérience</strong> au cœur du Maine-et-Loire, notre entreprise familiale a réalisé plus de <strong>15 000 interventions</strong> dans <strong>La Fayette, Eblé et Monplaisir</strong>.
+                </p>
+                <p class="text-slate-600 text-base mb-8 leading-relaxed">
+                    Artisans diplômés d'État, couverts par une <strong>Garantie Décennale</strong>. Éligible aux <strong>aides MaPrimeRénov'</strong>.
+                </p>
+                <a href="tel:0743677303" class="inline-flex items-center gap-3 bg-slate-900 text-white py-4 px-8 rounded-2xl font-bold text-base btn-modern shadow-lg">
+                    <i class="fa-solid fa-phone text-rose-400"></i> Appeler un technicien
+                </a>
+            </div>
+
+            <!-- Image réduite sur mobile -->
+            <div class="relative mt-4 lg:mt-0">
+                <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?q=80&w=800&auto=format&fit=crop"
+                     alt="Artisan Plombier Angers"
+                     class="rounded-3xl shadow-xl w-full h-56 sm:h-72 md:h-96 lg:h-[480px] object-cover border-4 border-white">
+                <div class="absolute -bottom-5 -left-3 bg-white px-6 py-4 rounded-2xl shadow-xl border border-slate-100 z-10">
+                    <p class="text-3xl font-black text-rose-600 leading-none">100%</p>
+                    <p class="text-[10px] font-bold text-slate-400 uppercase tracking-widest mt-1">Sérénité Garantie</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SERVICES
+════════════════════════════════════════════ -->
+<section id="services" class="bg-white py-14 md:py-24 border-b border-slate-100">
+    <div class="container mx-auto px-4 max-w-7xl">
+
+        <div class="mb-10 md:mb-16">
+            <span class="text-rose-600 font-bold text-[10px] uppercase tracking-[0.3em] block mb-3">Expertise & Certification</span>
+            <h2 class="text-2xl sm:text-3xl md:text-5xl font-black text-slate-950 tracking-tight leading-tight">
+                Prestations de<br><span class="text-slate-400">haute précision.</span>
+            </h2>
+        </div>
+
+        <!-- CAROUSEL SERVICES : 1 carte à la fois sur mobile -->
+        <div class="relative lg:hidden">
+            <div id="servicesCarousel"
+                 class="flex overflow-x-auto snap-x snap-mandatory"
+                 style="-webkit-overflow-scrolling: touch; scrollbar-width: none; scroll-behavior: smooth;">
+
+                <div class="snap-center flex-shrink-0 w-full px-1 group">
+                    <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 shadow-inner" style="height:200px">
+                        <img src="https://saneamientosmungia.com/wp-content/uploads/2021/07/75949260_l-1020x680.jpg"
+                             class="w-full h-full object-cover" alt="Dépannage">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                            <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">01 / Dépannage</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-2">Dépannage & Fuites</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-medium">Soudure cuivre, PER, étanchéité. Intervention rapide, sécurité totale.</p>
+                </div>
+
+                <div class="snap-center flex-shrink-0 w-full px-1 group">
+                    <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 shadow-inner" style="height:200px">
+                        <img src="https://europeanhousehold.com/cdn/shop/files/parkside-pump-unblocker-european-house-hold-2.png?v=1705970017"
+                             class="w-full h-full object-cover" alt="Sanitaires">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                            <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">02 / Sanitaires</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-2">Débouchage & WC</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-medium">Maintenance Geberit, curage haute pression. Performance garantie.</p>
+                </div>
+
+                <div class="snap-center flex-shrink-0 w-full px-1 group">
+                    <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 shadow-inner" style="height:200px">
+                        <img src="https://www.cedeo.fr/fstrz/r/s/www.cedeo.fr/sites/default/files/advice_image/Fotolia_188442444_S2-compressor.jpg"
+                             class="w-full h-full object-cover" alt="Chauffage">
+                        <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                            <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">03 / Thermique</span>
+                        </div>
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-950 mb-2">Chauffage & Eau</h3>
+                    <p class="text-slate-500 text-sm leading-relaxed font-medium">Chaudière gaz, ballons d'eau, désembouage. Confort optimisé.</p>
+                </div>
+            </div>
+
+            <!-- Indicateurs points + flèche animée -->
+            <div class="flex items-center justify-center gap-4 mt-5">
+                <div class="flex gap-2" id="servicesDots">
+                    <button onclick="goToSlide('servicesCarousel','servicesDots',0)" class="w-2.5 h-2.5 rounded-full bg-rose-600 transition-all"></button>
+                    <button onclick="goToSlide('servicesCarousel','servicesDots',1)" class="w-2.5 h-2.5 rounded-full bg-slate-200 transition-all"></button>
+                    <button onclick="goToSlide('servicesCarousel','servicesDots',2)" class="w-2.5 h-2.5 rounded-full bg-slate-200 transition-all"></button>
+                </div>
+                <span id="swipeHintServices" class="flex items-center gap-1 text-[11px] text-slate-400 font-medium">
+                    Glisser <span class="animate-bounce inline-block">→</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- Grille normale sur desktop -->
+        <div class="hidden lg:grid lg:grid-cols-3 lg:gap-10">
+            <div class="group">
+                <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 service-img shadow-inner">
+                    <img src="https://saneamientosmungia.com/wp-content/uploads/2021/07/75949260_l-1020x680.jpg"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Dépannage">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                        <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">01 / Dépannage</span>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-slate-950 mb-2">Dépannage & Fuites</h3>
+                <p class="text-slate-500 text-sm leading-relaxed font-medium">Soudure cuivre, PER, étanchéité. Intervention rapide, sécurité totale.</p>
+                <div class="h-px w-full bg-slate-100 group-hover:bg-rose-600 transition-colors duration-500 mt-4"></div>
+            </div>
+            <div class="group">
+                <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 service-img shadow-inner">
+                    <img src="https://europeanhousehold.com/cdn/shop/files/parkside-pump-unblocker-european-house-hold-2.png?v=1705970017"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Sanitaires">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                        <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">02 / Sanitaires</span>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-slate-950 mb-2">Débouchage & WC</h3>
+                <p class="text-slate-500 text-sm leading-relaxed font-medium">Maintenance Geberit, curage haute pression. Performance garantie.</p>
+                <div class="h-px w-full bg-slate-100 group-hover:bg-blue-600 transition-colors duration-500 mt-4"></div>
+            </div>
+            <div class="group">
+                <div class="relative mb-5 overflow-hidden rounded-2xl bg-slate-100 service-img shadow-inner">
+                    <img src="https://www.cedeo.fr/fstrz/r/s/www.cedeo.fr/sites/default/files/advice_image/Fotolia_188442444_S2-compressor.jpg"
+                         class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" alt="Chauffage">
+                    <div class="absolute top-4 left-4 bg-white/90 backdrop-blur px-3 py-1.5 rounded-full shadow-sm">
+                        <span class="text-[9px] font-black tracking-widest uppercase text-slate-900">03 / Thermique</span>
+                    </div>
+                </div>
+                <h3 class="text-lg font-bold text-slate-950 mb-2">Chauffage & Eau</h3>
+                <p class="text-slate-500 text-sm leading-relaxed font-medium">Chaudière gaz, ballons d'eau, désembouage. Confort optimisé.</p>
+                <div class="h-px w-full bg-slate-100 group-hover:bg-orange-500 transition-colors duration-500 mt-4"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<section class="py-6 lg:py-12 bg-slate-900 text-white">
+    <div class="container mx-auto px-4">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+            <div class="group">
+                <div class="w-12 h-12 lg:w-16 lg:h-16 bg-white/5 text-rose-500 rounded-2xl flex items-center justify-center mx-auto mb-3 text-xl lg:text-2xl transition-all group-hover:bg-rose-600 group-hover:text-white">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h4 class="font-extrabold text-xs uppercase tracking-widest mb-1">Rapide</h4>
+                <p class="text-[10px] text-slate-400">-30 min d'attente</p>
+            </div>
+            <div class="group">
+                <div class="w-12 h-12 lg:w-16 lg:h-16 bg-white/5 text-rose-500 rounded-2xl flex items-center justify-center mx-auto mb-3 text-xl lg:text-2xl transition-all group-hover:bg-rose-600 group-hover:text-white">
+                    <i class="fa-solid fa-hand-sparkles"></i>
+                </div>
+                <h4 class="font-extrabold text-xs uppercase tracking-widest mb-1">Sans Dégâts</h4>
+                <p class="text-[10px] text-slate-400">Nettoyage inclus</p>
+            </div>
+            <div class="group">
+                <div class="w-12 h-12 lg:w-16 lg:h-16 bg-white/5 text-rose-500 rounded-2xl flex items-center justify-center mx-auto mb-3 text-xl lg:text-2xl transition-all group-hover:bg-rose-600 group-hover:text-white">
+                    <i class="fa-solid fa-file-invoice-dollar"></i>
+                </div>
+                <h4 class="font-extrabold text-xs uppercase tracking-widest mb-1">Tarif Fixe</h4>
+                <p class="text-[10px] text-slate-400">Pas de surprise</p>
+            </div>
+            <div class="group">
+                <div class="w-12 h-12 lg:w-16 lg:h-16 bg-white/5 text-rose-500 rounded-2xl flex items-center justify-center mx-auto mb-3 text-xl lg:text-2xl transition-all group-hover:bg-rose-600 group-hover:text-white">
+                    <i class="fa-solid fa-shield"></i>
+                </div>
+                <h4 class="font-extrabold text-xs uppercase tracking-widest mb-1">Sécurisé</h4>
+                <p class="text-[10px] text-slate-400">Assurance Décennale</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     RECHERCHE DE FUITE
+════════════════════════════════════════════ -->
+<section id="fuite" class="py-14 md:py-24 bg-slate-50">
+    <div class="container mx-auto px-4 max-w-7xl">
+        <div class="grid lg:grid-cols-2 gap-10 items-center">
+
+            <!-- Image réduite sur mobile -->
+            <div class="relative">
+                <div class="overflow-hidden rounded-2xl shadow-xl">
+                    <img src="https://www.infobuildenergia.it/Allegati/12200.jpg"
+                         class="w-full h-52 sm:h-72 object-cover lg:h-auto lg:aspect-square" alt="Caméra thermique">
+                </div>
+                <div class="absolute -bottom-4 -right-2 bg-slate-950 text-white p-5 rounded-2xl shadow-lg">
+                    <p class="text-[9px] font-bold tracking-widest uppercase opacity-60 mb-0.5">Technologie</p>
+                    <p class="text-base font-bold italic font-serif leading-none">Non-Destructive</p>
+                </div>
+            </div>
+
+            <div class="pt-6 lg:pt-0">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-black text-slate-950 mb-5 tracking-tight leading-tight">
+                    Le futur de la recherche de fuite.
+                </h2>
+                <p class="text-slate-600 text-base leading-relaxed mb-8 font-medium">
+                    Technologies avancées pour préserver votre bien à <strong>Angers</strong>. Plus de casse inutile.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex gap-5 items-start">
+                        <span class="text-xs font-black text-rose-600 mt-1 flex-shrink-0">01</span>
+                        <div>
+                            <h4 class="text-base font-bold text-slate-950 mb-1">Imagerie Thermique</h4>
+                            <p class="text-sm text-slate-500 font-medium leading-relaxed">Identification immédiate des fuites encastrées.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <span class="text-xs font-black text-rose-600 mt-1 flex-shrink-0">02</span>
+                        <div>
+                            <h4 class="text-base font-bold text-slate-950 mb-1">Analyse au Gaz Traceur</h4>
+                            <p class="text-sm text-slate-500 font-medium leading-relaxed">Localisation millimétrée sur réseaux invisibles.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-5 items-start">
+                        <span class="text-xs font-black text-rose-600 mt-1 flex-shrink-0">03</span>
+                        <div>
+                            <h4 class="text-base font-bold text-slate-950 mb-1">Écoute Électro-Acoustique</h4>
+                            <p class="text-sm text-slate-500 font-medium leading-relaxed">Détection du passage d'eau sous pression.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     TARIFS
+════════════════════════════════════════════ -->
+<section id="tarifs" class="bg-slate-950 text-white py-14 md:py-24">
+    <div class="container mx-auto px-4">
+        <h2 class="text-2xl sm:text-3xl md:text-4xl font-extrabold mb-10 text-center tracking-tight">Prix & Transparence</h2>
+        <div class="grid lg:grid-cols-2 gap-8 items-center max-w-5xl mx-auto">
+            <div class="space-y-4">
+                <p class="text-base text-slate-400 font-light italic border-l-4 border-rose-600 pl-4 mb-6">
+                    Tarif communiqué avant chaque intervention. Zéro surprise.
+                </p>
+                <div class="flex justify-between items-center p-5 bg-white/5 rounded-2xl border border-white/10">
+                    <span class="font-medium text-sm">Dépannage simple</span>
+                    <span class="text-rose-500 font-black text-xl">75 € <small class="text-xs">TTC</small></span>
+                </div>
+                <div class="flex justify-between items-center p-5 bg-white/5 rounded-2xl border border-white/10">
+                    <span class="font-medium text-sm">Urgence (Nuit & WE)</span>
+                    <span class="text-rose-500 font-black text-xl">120 – 180 €</span>
+                </div>
+                <div class="flex justify-between items-center p-5 bg-white/5 rounded-2xl border border-white/10">
+                    <span class="font-medium text-sm">Pose Ballon eau chaude</span>
+                    <span class="text-rose-500 font-black text-xl">Dès 520 €</span>
+                </div>
+            </div>
+
+            <div class="glass-effect p-8 rounded-3xl text-center relative border border-white/20 mt-4 lg:mt-0">
+                <div class="absolute -top-5 left-1/2 -translate-x-1/2 bg-rose-600 text-white px-6 py-1.5 rounded-full text-[10px] font-bold uppercase tracking-widest whitespace-nowrap">Estimation gratuite</div>
+                <h3 class="text-xl font-bold mb-5 mt-2">Besoin d'un tarif précis ?</h3>
+                <a href="tel:0743677303" class="bg-white text-slate-950 block w-full py-5 rounded-2xl font-black text-2xl sm:text-3xl mb-4 btn-modern">07 43 67 73 03</a>
+                <p class="text-[10px] opacity-50 uppercase tracking-[0.2em] font-bold">Rappel en moins de 10 min</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- ═══════════════════════════════════════════
+     AVIS CLIENTS
+════════════════════════════════════════════ -->
+<section class="py-14 md:py-24 bg-white">
+    <div class="container mx-auto px-4">
+        <span class="text-rose-600 font-bold text-[10px] uppercase tracking-[0.3em] block mb-3 text-center">Ils nous font confiance</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-3 text-center">Avis Clients</h2>
+        <div class="flex items-center justify-center gap-2 mb-10">
+            <span class="text-yellow-400">★★★★★</span>
+            <span class="font-bold text-slate-900 text-sm">4.9/5</span>
+            <span class="text-slate-400 text-xs">· 127 avis Google</span>
+        </div>
+
+        <!-- CAROUSEL AVIS : 1 carte à la fois sur mobile -->
+        <div class="relative lg:hidden">
+            <div id="avisCarousel"
+                 class="flex overflow-x-auto snap-x snap-mandatory"
+                 style="-webkit-overflow-scrolling: touch; scrollbar-width: none; scroll-behavior: smooth;">
+
+                <div class="snap-center flex-shrink-0 w-full px-1">
+                    <div class="bg-slate-50 p-6 rounded-3xl text-left border border-slate-100">
+                        <div class="text-yellow-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Fuite détectée un samedi soir à La Doutre. Arrivée en 25 min. Prix respecté. Je recommande !"</p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                            <div class="avatar-circle" style="background:#e11d48;">M</div>
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">Marc L.</p>
+                                <p class="text-[10px] text-slate-400">La Doutre · Il y a 2 semaines</p>
+                            </div>
+                            <i class="fa-brands fa-google text-slate-300 text-lg ml-auto"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="snap-center flex-shrink-0 w-full px-1">
+                    <div class="bg-slate-50 p-6 rounded-3xl text-left border-t-4 border-rose-500 border border-slate-100">
+                        <div class="text-yellow-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Remplacement du ballon d'eau chaude impeccable. Chantier propre et devis respecté à l'euro près."</p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                            <div class="avatar-circle" style="background:#7c3aed;">S</div>
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">Sophie M.</p>
+                                <p class="text-[10px] text-slate-400">Belle-Beille · Il y a 1 mois</p>
+                            </div>
+                            <i class="fa-brands fa-google text-slate-300 text-lg ml-auto"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="snap-center flex-shrink-0 w-full px-1">
+                    <div class="bg-slate-50 p-6 rounded-3xl text-left border border-slate-100">
+                        <div class="text-yellow-400 mb-3 text-sm">★★★★★</div>
+                        <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Recherche de fuite avec caméra thermique sans casse. Rapport pour l'assurance prêt en 24h."</p>
+                        <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                            <div class="avatar-circle" style="background:#0891b2;">T</div>
+                            <div>
+                                <p class="font-bold text-slate-900 text-sm">Thomas L.</p>
+                                <p class="text-[10px] text-slate-400">Saint-Serge · Il y a 3 semaines</p>
+                            </div>
+                            <i class="fa-brands fa-google text-slate-300 text-lg ml-auto"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Indicateurs points + flèche animée -->
+            <div class="flex items-center justify-center gap-4 mt-5">
+                <div class="flex gap-2" id="avisDots">
+                    <button onclick="goToSlide('avisCarousel','avisDots',0)" class="w-2.5 h-2.5 rounded-full bg-rose-600 transition-all"></button>
+                    <button onclick="goToSlide('avisCarousel','avisDots',1)" class="w-2.5 h-2.5 rounded-full bg-slate-200 transition-all"></button>
+                    <button onclick="goToSlide('avisCarousel','avisDots',2)" class="w-2.5 h-2.5 rounded-full bg-slate-200 transition-all"></button>
+                </div>
+                <span id="swipeHintAvis" class="flex items-center gap-1 text-[11px] text-slate-400 font-medium">
+                    Glisser <span class="animate-bounce inline-block">→</span>
+                </span>
+            </div>
+        </div>
+
+        <!-- Grille normale sur desktop -->
+        <div class="hidden lg:grid lg:grid-cols-3 lg:gap-6">
+            <div class="bg-slate-50 p-6 rounded-3xl transition hover:shadow-xl text-left">
+                <div class="text-yellow-400 mb-3 text-xs">★★★★★</div>
+                <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Fuite détectée un samedi soir à La Doutre. Arrivée en 25 min. Prix respecté. Je recommande !"</p>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                    <div class="avatar-circle" style="background:#e11d48;">M</div>
+                    <div><p class="font-bold text-slate-900 text-sm">Marc L.</p><p class="text-[10px] text-slate-400">La Doutre · Il y a 2 semaines</p></div>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-6 rounded-3xl transition hover:shadow-xl border-t-4 border-rose-500 text-left">
+                <div class="text-yellow-400 mb-3 text-xs">★★★★★</div>
+                <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Remplacement du ballon d'eau chaude impeccable. Chantier propre et devis respecté à l'euro près."</p>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                    <div class="avatar-circle" style="background:#7c3aed;">S</div>
+                    <div><p class="font-bold text-slate-900 text-sm">Sophie M.</p><p class="text-[10px] text-slate-400">Belle-Beille · Il y a 1 mois</p></div>
+                </div>
+            </div>
+            <div class="bg-slate-50 p-6 rounded-3xl transition hover:shadow-xl text-left">
+                <div class="text-yellow-400 mb-3 text-xs">★★★★★</div>
+                <p class="text-slate-600 italic leading-relaxed text-sm mb-6">"Recherche de fuite avec caméra thermique sans casse. Rapport pour l'assurance prêt en 24h."</p>
+                <div class="flex items-center gap-3 pt-4 border-t border-slate-200">
+                    <div class="avatar-circle" style="background:#0891b2;">T</div>
+                    <div><p class="font-bold text-slate-900 text-sm">Thomas L.</p><p class="text-[10px] text-slate-400">Saint-Serge · Il y a 3 semaines</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ═══════════════════════════════════════════
+     FAQ
+════════════════════════════════════════════ -->
+<section id="faq" class="py-14 md:py-24 bg-white">
+    <div class="container mx-auto px-4 max-w-3xl">
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-10 text-center">Questions fréquentes</h2>
+        <div class="space-y-3">
+
+            <div class="faq-item border border-slate-100 rounded-2xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                <div class="flex justify-between items-center px-5 py-4">
+                    <h4 class="text-base font-bold text-slate-900 pr-3">Quel est le prix d'un plombier à Angers ?</h4>
+                    <span class="faq-icon text-rose-600 text-2xl font-light leading-none flex-shrink-0">+</span>
+                </div>
+                <div class="faq-answer px-5 text-slate-500 text-sm leading-relaxed">
+                    <p class="pb-5">Entre 75€ et 120€ TTC pour une intervention standard. Tarif toujours communiqué avant le début des travaux.</p>
+                </div>
+            </div>
+
+            <div class="faq-item border border-slate-100 rounded-2xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                <div class="flex justify-between items-center px-5 py-4">
+                    <h4 class="text-base font-bold text-slate-900 pr-3">Quel est le prix horaire ?</h4>
+                    <span class="faq-icon text-rose-600 text-2xl font-light leading-none flex-shrink-0">+</span>
+                </div>
+                <div class="faq-answer px-5 text-slate-500 text-sm leading-relaxed">
+                    <p class="pb-5">Entre 50€ et 80€ HT de l'heure selon la complexité du chantier.</p>
+                </div>
+            </div>
+
+            <div class="faq-item border border-slate-100 rounded-2xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                <div class="flex justify-between items-center px-5 py-4">
+                    <h4 class="text-base font-bold text-slate-900 pr-3">Comment choisir un bon plombier ?</h4>
+                    <span class="faq-icon text-rose-600 text-2xl font-light leading-none flex-shrink-0">+</span>
+                </div>
+                <div class="faq-answer px-5 text-slate-500 text-sm leading-relaxed">
+                    <p class="pb-5">Vérifiez la certification RGE et l'attestation de Garantie Décennale. Méfiez-vous des artisans sans numéro SIRET.</p>
+                </div>
+            </div>
+
+            <div class="faq-item border border-slate-100 rounded-2xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                <div class="flex justify-between items-center px-5 py-4">
+                    <h4 class="text-base font-bold text-slate-900 pr-3">Intervenez-vous le week-end et la nuit ?</h4>
+                    <span class="faq-icon text-rose-600 text-2xl font-light leading-none flex-shrink-0">+</span>
+                </div>
+                <div class="faq-answer px-5 text-slate-500 text-sm leading-relaxed">
+                    <p class="pb-5">Oui, 24h/24 et 7j/7 pour les urgences. Supplément nuit/WE : 120€ à 180€.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ZONE D'INTERVENTION
+════════════════════════════════════════════ -->
+<section id="zone" class="py-14 md:py-24 bg-slate-50">
+    <div class="container mx-auto px-4">
+        <div class="grid lg:grid-cols-2 gap-8 items-center max-w-6xl mx-auto">
+            <div>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mb-4">Zone d'intervention 49</h2>
+                <p class="text-slate-600 mb-6 text-base">Intervention en <strong>30 min</strong> dans tous les quartiers d'Angers :</p>
+                <div class="grid grid-cols-2 gap-3">
+                    <div class="flex items-center gap-2 p-4 bg-white rounded-2xl shadow-sm font-semibold text-slate-700 text-sm">
+                        <i class="fa-solid fa-location-dot text-rose-600 text-sm"></i> La Doutre
+                    </div>
+                    <div class="flex items-center gap-2 p-4 bg-white rounded-2xl shadow-sm font-semibold text-slate-700 text-sm">
+                        <i class="fa-solid fa-location-dot text-rose-600 text-sm"></i> Belle-Beille
+                    </div>
+                    <div class="flex items-center gap-2 p-4 bg-white rounded-2xl shadow-sm font-semibold text-slate-700 text-sm">
+                        <i class="fa-solid fa-location-dot text-rose-600 text-sm"></i> Saint-Serge
+                    </div>
+                    <div class="flex items-center gap-2 p-4 bg-white rounded-2xl shadow-sm font-semibold text-slate-700 text-sm">
+                        <i class="fa-solid fa-location-dot text-rose-600 text-sm"></i> Avrillé / Trélazé
+                    </div>
+                </div>
+            </div>
+            <!-- Carte moins haute sur mobile -->
+            <div class="rounded-3xl overflow-hidden shadow-xl h-60 sm:h-80 lg:h-[400px] border-[8px] border-white">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d43147.24584218901!2d-0.6015569427670842!3d47.47228519198642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x480878939c87895b%3A0x40d37521a0ded30!2sAngers!5e0!3m2!1sfr!2sfr!4v1715850000000!5m2!1sfr!2sfr"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+════════════════════════════════════════════ -->
+<section id="contact" class="py-14 md:py-24 bg-slate-50">
+    <div class="container mx-auto px-4 max-w-2xl">
+        <div class="text-center mb-8">
+            <span class="text-rose-600 font-bold text-[10px] uppercase tracking-[0.3em] block mb-3">Réponse en moins de 10 minutes</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Demandez votre devis gratuit</h2>
+        </div>
+        <div class="bg-white rounded-3xl shadow-lg p-6 sm:p-8">
+            <!-- 1 colonne sur mobile, 2 sur sm+ -->
+            <div class="grid sm:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2">Prénom</label>
+                    <input type="text" placeholder="Jean"
+                           class="w-full border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-rose-500 transition text-sm">
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2">Téléphone</label>
+                    <input type="tel" placeholder="06 00 00 00 00"
+                           class="w-full border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-rose-500 transition text-sm">
+                </div>
+            </div>
+            <div class="mb-4">
+                <label class="block text-sm font-bold text-slate-700 mb-2">Votre problème</label>
+                <select class="w-full border border-slate-200 rounded-xl px-4 py-3 text-slate-600 focus:outline-none focus:border-rose-500 transition text-sm bg-white">
+                    <option>Fuite d'eau</option>
+                    <option>Débouchage</option>
+                    <option>Chaudière / Chauffage</option>
+                    <option>Ballon d'eau chaude</option>
+                    <option>Autre</option>
+                </select>
+            </div>
+            <div class="mb-6">
+                <label class="block text-sm font-bold text-slate-700 mb-2">Message (optionnel)</label>
+                <textarea rows="3" placeholder="Décrivez votre problème..."
+                          class="w-full border border-slate-200 rounded-xl px-4 py-3 text-slate-800 focus:outline-none focus:border-rose-500 transition text-sm resize-none"></textarea>
+            </div>
+            <button onclick="alert('Demande envoyée ! Nous vous rappelons dans moins de 10 minutes.')"
+                    class="w-full bg-rose-600 text-white py-4 rounded-2xl font-black text-lg btn-modern shadow-md hover:bg-rose-700 transition flex items-center justify-center gap-2">
+                <i class="fa-solid fa-paper-plane"></i> Envoyer ma demande
+            </button>
+            <p class="text-center text-xs text-slate-400 mt-4">Ou appelez : <a href="tel:0743677303" class="text-rose-600 font-bold">07 43 67 73 03</a></p>
+        </div>
+    </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+════════════════════════════════════════════ -->
+<footer class="bg-slate-950 text-white py-14 border-t border-white/5 pb-28 lg:pb-14">
+    <div class="container mx-auto px-4 grid lg:grid-cols-3 gap-10">
+        <div>
+            <h4 class="text-2xl font-black mb-4">Plombier Angers</h4>
+            <p class="text-slate-400 leading-relaxed mb-6 italic text-sm">"Expertise, transparence et rapidité au service des Angevins depuis 2004."</p>
+            <div class="flex gap-6 text-2xl">
+                <a href="#" class="text-slate-600 hover:text-rose-500 transition"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#" class="text-slate-600 hover:text-rose-500 transition"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" class="text-slate-600 hover:text-rose-500 transition"><i class="fa-brands fa-google"></i></a>
+            </div>
+        </div>
+        <div class="lg:col-span-2 grid sm:grid-cols-2 gap-8">
+            <div>
+                <h5 class="text-rose-500 font-bold uppercase tracking-widest text-xs mb-6">Navigation</h5>
+                <ul class="space-y-3 text-slate-400 text-sm">
+                    <li><a href="#histoire" class="hover:text-white transition">L'entreprise</a></li>
+                    <li><a href="#services" class="hover:text-white transition">Nos Services</a></li>
+                    <li><a href="#tarifs" class="hover:text-white transition">Nos Tarifs</a></li>
+                    <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="text-rose-500 font-bold uppercase tracking-widest text-xs mb-6">Mentions Légales</h5>
+                <p class="text-slate-400 text-xs leading-relaxed mb-3">SIRET : 123 456 789 · RGE Qualibat · Assurance Décennale</p>
+                <p class="text-slate-400 text-xs">49000 Angers, Maine-et-Loire</p>
+                <p class="text-slate-600 text-xs mt-6 italic border-t border-white/5 pt-4">Site réalisé par  <br><strong class="text-white"> Felix Agency</strong></p>
+            </div>
+        </div>
+    </div>
+    <div class="container mx-auto px-4 mt-10 pt-6 border-t border-white/5 text-center text-slate-600 text-xs">
+        © 2024 Plombier Angers · Tous droits réservés
+    </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════
+     BOUTON FLOTTANT MOBILE
+════════════════════════════════════════════ -->
+<div class="floating-cta">
+    <a href="tel:0743677303" class="bg-rose-600 text-white px-7 py-3.5 rounded-full font-black text-sm shadow-2xl shadow-rose-900/50 flex items-center gap-2 pulse-red">
+        <i class="fa-solid fa-phone"></i> 07 43 67 73 03
+    </a>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
